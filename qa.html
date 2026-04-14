@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人网站 | AI 问答</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">Personal Space</a>
+      <nav class="nav">
+        <a class="nav-link" href="index.html">个人名片</a>
+        <a class="nav-link" href="review.html">学习复盘</a>
+        <a class="nav-link active" href="qa.html">AI 问答</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-banner card">
+        <p class="eyebrow">AI Assistant</p>
+        <h1>AI 问答</h1>
+        <p class="hero-text">
+          用一个更轻盈的界面展示我平时会问 AI 的问题类型，包括学习建议、代码思路和表达优化。
+        </p>
+      </section>
+
+      <section class="chat-layout">
+        <div class="card assistant-card">
+          <div class="section-head">
+            <div>
+              <p class="section-tag">Prompt Panel</p>
+              <h3>常见提问</h3>
+            </div>
+            <span class="pill">Mock UI</span>
+          </div>
+          <div class="prompt-stack">
+            <div class="prompt-chip">怎么让我的网页更有层次感？</div>
+            <div class="prompt-chip">帮我解释这段 HTML 结构。</div>
+            <div class="prompt-chip">如何写出更清晰的学习复盘？</div>
+            <div class="prompt-chip">做个人网站时应该放哪些内容？</div>
+          </div>
+          <div class="input-box">
+            <label for="question">输入你的问题</label>
+            <textarea id="question" placeholder="例如：请帮我优化这个页面的配色与排版。"></textarea>
+            <button class="button primary full-width" type="button">发送问题</button>
+          </div>
+        </div>
+
+        <div class="card conversation-card">
+          <div class="message user-message">
+            <span class="message-role">我</span>
+            <p>我刚开始学前端，怎样才能把页面做得更像作品集，而不是课堂作业？</p>
+          </div>
+          <div class="message ai-message">
+            <span class="message-role">AI</span>
+            <p>可以先统一视觉规则，比如字体、颜色、圆角和留白，然后让每个页面都有清楚的重点区域，这样整体会更专业。</p>
+          </div>
+          <div class="message user-message">
+            <span class="message-role">我</span>
+            <p>那我应该优先练布局还是配色？</p>
+          </div>
+          <div class="message ai-message">
+            <span class="message-role">AI</span>
+            <p>先练布局和层级，再补配色。结构稳定之后，视觉优化会更容易，也更不容易越改越乱。</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
